@@ -1,0 +1,11 @@
+Warehouse_Zone,Total_Records,Avg_Monthly_Demand,Total_Demand_Cylinders,Stockout_Records,Avg_Lead_Time,Avg_Zone_Closing_Stock,Total_Units_Short,Avg_Family_Size,Avg_Income
+Bali,504,1.03,518,44,4.11,751.74,87,4.36,23218.78
+Berhampore,504,1.02,512,59,6.64,610.7,121,4.46,23648.97
+Domkal,504,1.03,519,42,4.17,918.08,84,4.52,23040.33
+Farakka,504,1.03,520,56,6.72,625.06,109,4.48,23477.44
+Jangipur,464,1.02,475,45,5.43,700.08,81,4.41,23850.18
+Kandi,504,1.01,511,33,3.25,849.39,68,4.49,23038.88
+Lalbagh,504,1.03,517,38,4.33,848.25,70,4.55,24031.93
+Raghunathganj,504,1.02,514,58,5.58,810.02,118,4.36,23234.22
+Samserganj,504,1.01,511,41,3.5,980.46,76,4.27,22520.26
+Suti,504,1.03,520,45,5.47,732.42,84,4.64,24166.97
